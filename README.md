@@ -33,7 +33,7 @@ def make_username(first_name, last_name):
 Create a function that switches the first and last component of a list while retaining the order of the middle components (if there are any)
 
 Functions(s), Method(s), and/or Operation(s) used:  
-- * - This is the unpacking operator. It is used when you want the middle components of a list to act under one variable so that they won't be affected when the first and last components are manipulated. Since we want the variable named middle to receive everything between the first and last component of a list, we place the asterisk(*) there.
+- \*  - This is the unpacking operator. It is used when you want the middle components of a list to act under one variable so that they won't be affected when the first and last components are manipulated. Since we want the variable named middle to receive everything between the first and last component of a list, we place the asterisk(*) there.
 
 Below is the completed code:
 ```python
